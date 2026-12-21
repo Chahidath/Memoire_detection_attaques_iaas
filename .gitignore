@@ -1,0 +1,6 @@
+*.pcap
+*.csv
+*.zip
+*.json
+__pycache__/
+.ipynb_checkpoints/
